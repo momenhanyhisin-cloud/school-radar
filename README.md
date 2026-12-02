@@ -1,22 +1,25 @@
-# School Radar · 文科转码选校工具
+# School Radar · Liberal-Arts-to-Tech Master's Program Selector
 
-面向文科背景（英语/人文/社科）申请数据科学、信息科学、数字人文、商业分析、本地化等硕士方向的选校参考工具。目标入学季：2028 秋（28 Fall）。
+A reference tool for applicants from humanities / social-science backgrounds (English, linguistics, etc.) moving into Data Science, Information Science, Digital Humanities, Business Analytics, Localization, and Computational Linguistics master's programs. Target intake: Fall 2028.
 
-## 文件
-- `index.html` — 选校报告网页（单文件自包含，可直接浏览器打开）。含稳妥档深挖、冲刺档门槛、预算测算、申请时间线、补强计划、核验清单。
-- `data/选校数据库_文科转码_公开版.md` — 结构化选校数据库（约 60 个项目、18 个地区），含 QS、学费、先修、截止、官网链接、梯队、核实状态与匹配逻辑。
+## Files
+- `index.html` — Self-contained selection report (open directly in a browser). Covers the safe-tier deep dive, reach-tier thresholds, budget estimates, application timeline, gap-closing plan, and a verification checklist.
+- `data/选校数据库_文科转码_公开版.md` — Structured program database: regions C1–C18 plus C19 (Computational Linguistics / NLP / Language Technology track). Fields: QS rank, tuition, prerequisites, deadlines, official links, tier, verification status, and matching logic.
 
-## 使用
-- 本地：直接用浏览器打开 `index.html`。
-- 在线（GitHub Pages）：仓库 Settings → Pages → Build and deployment → Source 选 "Deploy from a branch" → Branch 选 `main` / `/(root)` → Save。约 1 分钟后访问 `https://momenhanyhisin-cloud.github.io/school-radar/`。
+## Usage
+- Local: open `index.html` in any browser.
+- Online (GitHub Pages): repo Settings → Pages → Build and deployment → Source = "Deploy from a branch" → Branch = `main` / `/(root)` → Save. After about one minute, visit `https://momenhanyhisin-cloud.github.io/school-radar/`.
 
-## 数据口径
-- 官网核实优先；第三方/估算标「待核验」；费用折人民币；每条附来源链接。
-- 数据为 2026/27–2027 批次公示，2028 批次日期与学费普遍未公布，引用须标「待核验/推算」。
-- 汇率与生活费为粗估，申请前以官网当年数字为准。
+## Data conventions
+- Official university sources take priority; third-party or estimated figures are marked "待核验" (to be verified). Costs are converted to CNY, and each entry carries a source link.
+- Figures reflect the 2026/27–2027 published cycles. Fall 2028 deadlines and tuition are generally not yet published; any such reference must be flagged "to be verified / projected".
+- Exchange rates and living costs are rough estimates. Confirm against each university's current-year figures before applying.
 
-## 免责
-本工具仅供选校参考，不构成录取承诺。所有项目信息以各校官网当年公布为准。
+## Maintenance
+This repository is maintained periodically by the owner. Updates are pushed only on explicit request.
 
-## 隐私
-本仓库为公开项目数据，不含任何特定个人的隐私信息。
+## Disclaimer
+For reference only; not an admission guarantee. All program details are subject to each university's official current-year publication.
+
+## Privacy
+This repository contains public program data only. No personal information of any specific individual is included.

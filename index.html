@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>稳妥档深挖 · 文科转码选校 · 28 Fall</title>
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap">
+<style>
+:root{
+  --ink:#1a2332; --ink2:#4a5568; --ink3:#8a94a6;
+  --bg:#f6f7f9; --card:#ffffff; --line:#e3e7ee;
+  --blue:#1f5fa8; --blue-bg:#eaf1fa;
+  --green:#1e7d4f; --green-bg:#e8f5ee;
+  --orange:#b45309; --orange-bg:#fdf3e3;
+  --red:#b03a3a; --red-bg:#fbeaea;
+  --gray:#6b7280; --gray-bg:#eef0f3;
+  --amber:#92600a; --amber-bg:#fdf6e0;
+  --serif:"Noto Serif SC","Songti SC","SimSun",serif;
+  --sans:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.75;font-size:15px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.hero{background:linear-gradient(135deg,#16283f 0%,#1f3a5f 60%,#274b73 100%);color:#fff;padding:52px 0 40px}
+.hero h1{font-family:var(--serif);font-size:30px;font-weight:900;letter-spacing:.02em}
+.hero .sub{margin-top:10px;color:#c7d5e8;font-size:14px;max-width:760px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chip{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:4px 14px;font-size:12.5px;color:#e8eef7}
+nav{position:sticky;top:0;z-index:50;background:#ffffffee;backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:4px;overflow-x:auto;padding:0 20px}
+nav a{flex-shrink:0;padding:13px 14px;font-size:13.5px;color:var(--ink2);text-decoration:none;border-bottom:2px solid transparent}
+nav a:hover{color:var(--blue)}
+nav a.on{color:var(--blue);border-bottom-color:var(--blue);font-weight:700}
+section{padding:44px 0 8px}
+h2{font-family:var(--serif);font-size:22px;font-weight:700;margin-bottom:6px}
+h2 .no{color:var(--blue);margin-right:8px}
+.lead{color:var(--ink2);font-size:14px;margin-bottom:20px;max-width:860px}
+.badge{display:inline-block;border-radius:5px;padding:1px 9px;font-size:12px;font-weight:700;white-space:nowrap}
+.b-green{background:var(--green-bg);color:var(--green)}
+.b-orange{background:var(--orange-bg);color:var(--orange)}
+.b-blue{background:var(--blue-bg);color:var(--blue)}
+.b-red{background:var(--red-bg);color:var(--red)}
+.b-gray{background:var(--gray-bg);color:var(--gray)}
+.b-amber{background:var(--amber-bg);color:var(--amber);border:1px dashed #d9b45e}
+.note{background:var(--amber-bg);border:1px solid #ecd9a8;border-radius:10px;padding:14px 18px;font-size:13.5px;color:#6b4e12;margin:14px 0}
+.note b{color:#8a5a00}
+a.src{color:var(--blue);text-decoration:none;border-bottom:1px dotted var(--blue);word-break:break-all}
+a.src:hover{border-bottom-style:solid}
+.fixgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.fix{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--red);border-radius:10px;padding:16px 18px}
+.fix h3{font-size:14.5px;margin-bottom:6px}
+.fix p{font-size:13px;color:var(--ink2)}
+.school{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin-bottom:16px;box-shadow:0 1px 3px rgba(20,35,60,.05)}
+.school .top{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px;margin-bottom:4px}
+.school h3{font-family:var(--serif);font-size:18px;font-weight:700}
+.school .en{font-size:13px;color:var(--ink3)}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 14px}
+.meta .m{background:var(--bg);border:1px solid var(--line);border-radius:7px;padding:3px 11px;font-size:12.5px;color:var(--ink2)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:0 26px}
+@media(max-width:760px){.cols{grid-template-columns:1fr}}
+.kv{border-top:1px dashed var(--line);padding:9px 0;font-size:13.5px}
+.kv .k{font-weight:700;display:block;font-size:12.5px;letter-spacing:.04em;color:var(--blue)}
+.kv .v{color:var(--ink2)}
+.kv .v b{color:var(--ink)}
+.fit{margin-top:14px;background:var(--green-bg);border-radius:9px;padding:12px 16px;font-size:13.5px;color:#1c5c3c}
+.fit.warn{background:var(--orange-bg);color:#7c4a0a}
+.fit b{display:block;margin-bottom:2px}
+.links{margin-top:12px;font-size:12.5px;color:var(--ink3)}
+.tblwrap{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:12px}
+table{width:100%;border-collapse:collapse;font-size:13px;min-width:720px}
+th{background:#f0f3f7;text-align:left;padding:11px 14px;font-size:12.5px;color:var(--ink2);border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:11px 14px;border-bottom:1px solid #eef1f5;vertical-align:top;color:var(--ink2)}
+tr:last-child td{border-bottom:none}
+td b{color:var(--ink)}
+.ok{color:var(--green);font-weight:700}
+.over{color:var(--red);font-weight:700}
+.mid{color:var(--orange);font-weight:700}
+.tl{border-left:3px solid var(--blue);margin-left:8px;padding-left:26px}
+.tl .step{position:relative;padding-bottom:22px}
+.tl .step::before{content:"";position:absolute;left:-33px;top:6px;width:11px;height:11px;border-radius:50%;background:var(--blue);border:2.5px solid #fff;box-shadow:0 0 0 2px var(--blue)}
+.tl .when{font-weight:700;font-size:14px;color:var(--blue)}
+.tl .what{font-size:13.5px;color:var(--ink2);margin-top:2px}
+details{background:var(--card);border:1px solid var(--line);border-radius:10px;margin-bottom:10px}
+summary{cursor:pointer;padding:13px 18px;font-weight:700;font-size:14px;list-style:none}
+summary::before{content:"▸ ";color:var(--blue)}
+details[open] summary::before{content:"▾ "}
+details .body{padding:0 18px 15px;font-size:13.5px;color:var(--ink2)}
+ul.tight{padding-left:20px;font-size:13.5px;color:var(--ink2)}
+ul.tight li{margin-bottom:7px}
+footer{margin-top:50px;padding:26px 0 40px;border-top:1px solid var(--line);font-size:12.5px;color:var(--ink3)}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <h1>稳妥档深挖 · 文科转码选校报告</h1>
+    <p class="sub">英语本科 → 数据/信息/数字人文方向 · 2028 秋入学（28 Fall）· 基于官网逐校核实（2026-12-02）。所有 2026/27 批次数据推算到 28 批次处均标「待核验」。</p>
+    <div class="chips">
+      <span class="chip"><span>英语本科 → 数据 / 信息 / 数字人文</span></span>
+      <span class="chip"><span>2028 秋入学</span></span>
+      <span class="chip"><span>预算口径：年总 10–13 万人民币</span></span>
+      <span class="chip"><span>官网逐校核实 · 2026-12-02</span></span>
+    </div>
+  </div>
+</header>
+<nav id="nav">
+  <div class="wrap">
+    <a href="#fix"><span>关键修正</span></a>
+    <a href="#safe"><span>稳妥档深挖</span></a>
+    <a href="#reach"><span>冲刺档</span></a>
+    <a href="#floor"><span>保底与排除</span></a>
+    <a href="#budget"><span>预算测算</span></a>
+    <a href="#timeline"><span>申请时间线</span></a>
+    <a href="#plan"><span>补强计划</span></a>
+    <a href="#cv"><span>材料自查</span></a>
+    <a href="#verify"><span>核验清单</span></a>
+  </div>
+</nav>
+<div class="wrap">
+<section id="fix">
+  <h2><span class="no">01</span>本轮核实后的关键修正</h2>
+  <p class="lead">对照上一版知识库，官网核实推翻了 5 个旧判断。这些修正直接改变选校组合。</p>
+  <div class="fixgrid">
+    <div class="fix"><h3><span>UEF 数字营销 → 移出名单</span></h3><p><span>官网硬性要求：60 ECTS 商科课程（或商科学位）+ 5 ECTS 定量方法 + GPA 3.5/5，三条同时满足。英语本科无商科学分，不符合资格。</span></p></div>
+    <div class="fix"><h3><span>KU Leuven 信息管理 → 降为冲刺</span></h3><p><span>官网要求雅思 7.0（小分 6.5）+ 强制 GMAT 620（Q49）或 GRE Q164/V154。雅思 6.5 不够，且需另考 GMAT/GRE。</span></p></div>
+    <div class="fix"><h3><span>TCD 数字人文 → GPA 有缺口</span></h3><p><span>官网最低要求 GPA 3.3/4.0。GPA 低于此线但加权百分制 80+ 者，按换算有争取空间（TCD 按百分制换算），须邮件确认，列为冲刺。</span></p></div>
+    <div class="fix"><h3><span>NOVA IMS 总费用下修</span></h3><p><span>€2,500 预注册费官网明确「可抵扣学费」，非欧盟学费总额就是 €8,000（约 ¥6.4 万），不是旧表写的 €10,500。</span></p></div>
+    <div class="fix"><h3><span>爱尔兰两校费用落地 → 超预算</span></h3><p><span>UCD HCI 国际学费约 €24,700–25,200/年，TCD DH 约 €18,720–20,270/年（第三方口径，官网待核）。叠加都柏林生活费，年总 27–35 万，超出 10–13 万的年预算口径，改列冲刺（贵）。</span></p></div>
+    <div class="fix"><h3><span>Aalto BA → 不符合资格</span></h3><p><span>官网 Eligibility 要求商经相关本科学位。英语专业不满足，移出稳妥档。</span></p></div>
+  </div>
+</section>
+<section id="safe">
+  <h2><span class="no">02</span>稳妥档深挖（背景匹配 + 成本可控）</h2>
+  <p class="lead">筛选口径：英语本科可申、先修缺口可用网课证书/项目经历覆盖、年总花费约 10–13 万人民币。学费均为官网 2026/27 或 2027 批次口径，28 批次须复核。汇率粗算：1€≈8.0 元，1 RM≈1.63 元，100 日元≈5 元，1 SEK≈0.68 元。</p>
+  <div class="school">
+    <div class="top"><h3><span>波尔图大学 FEP · 数据分析硕士</span></h3><span class="en">Master in Data Analytics (MADSAD)</span><span class="badge b-green"><span>稳妥</span></span><span class="badge b-blue"><span>QS #237</span></span></div>
+    <div class="meta"><span class="m"><span>葡萄牙 · 波尔图</span></span><span class="m"><span>2 年 / 120 ECTS</span></span><span class="m"><span>全英授课</span></span><span class="m"><span>晚间上课（可兼职）</span></span><span class="m"><span>9 月入学</span></span><span class="m"><span>名额约 35</span></span></div>
+    <div class="cols">
+      <div>
+        <div class="kv"><span class="k">学费（官网 2026/27）</span><span class="v"><b>国际生 €5,000/年 ≈ ¥4.0 万/年</b>；两年共 €10,000 ≈ ¥8 万。EU 生 €1,500/年。</span></div>
+        <div class="kv"><span class="k">先修与门槛</span><span class="v">官方招生公告：任何领域的本科学位均可申请（含外国 Bologna 学位），或由学术委员会认可的课程/履历。<b>学生画像要求「具备基础统计知识」</b>——概率统计网课证书正好对口。在读生 29% 管理、27% 理工、27% 经济背景，文科生属少数但通道开放。</span></div>
+        <div class="kv"><span class="k">申请时间（28 批次推算）</span><span class="v">两轮制：第一轮约 1–3 月，第二轮约 8 月（参照 2023/24 官方公告节奏）。<span class="badge b-amber"><span>28 批次日期待核验</span></span></span></div>
+      </div>
+      <div>
+        <div class="kv"><span class="k">课程内容</span><span class="v">数据挖掘 I/II、数据库与编程、应用统计、最优化、预测与时间序列、数据分析。含 QTEM 交换网络与 EMOS（欧洲官方统计硕士）资格通道。</span></div>
+        <div class="kv"><span class="k">年总花费估算</span><span class="v"><b>约 ¥10–12 万/年</b>（学费 4 万 + 波尔图生活费 6–8 万）。两年全程约 ¥20–24 万。</span></div>
+        <div class="kv"><span class="k">就业与留居</span><span class="v">波尔图有欧洲共享服务中心与科技外包产业；葡萄牙毕业后可转求职居留。职场葡语是长期变量，英语岗集中在数据/IT 外包。</span></div>
+      </div>
+    </div>
+    <div class="fit"><b>匹配点</b><span>任何专业可申 + 统计基础即可 + 学费欧洲低位 + 晚间制可打工。风险：班级以量化背景为主，入学后统计/编程课强度不低，建议入学前把 Python + 统计再夯实一轮。</span></div>
+    <div class="links"><span>项目页：</span><a class="src" href="https://programmes.fep.up.pt/masters/data-analytics/" target="_blank">programmes.fep.up.pt/masters/data-analytics</a></div>
+  </div>
+  <div class="school">
+    <div class="top"><h3><span>NOVA IMS（里斯本）· 数据科学与高级分析（商业分析方向）</span></h3><span class="en">MSc Data Science and Advanced Analytics – Business Analytics</span><span class="badge b-green"><span>稳妥</span></span><span class="badge b-blue"><span>Eduniversal 西欧数据分析第 1（2025）</span></span></div>
+    <div class="meta"><span class="m"><span>葡萄牙 · 里斯本</span></span><span class="m"><span>2 年 / 120 ECTS</span></span><span class="m"><span>全英授课</span></span><span class="m"><span>9 月入学</span></span><span class="m"><span>含带薪实习通道</span></span></div>
+    <div class="cols">
+      <div>
+        <div class="kv"><span class="k">学费（官网）</span><span class="v"><b>非欧盟总额 €8,000 ≈ ¥6.4 万</b>（第一年 €5,300，第二年 €2,700）。€2,500 预注册费<b>可抵扣学费</b>；申请费 €51。两期付款享 2.5% 折扣。</span></div>
+        <div class="kv"><span class="k">先修与门槛</span><span class="v">官网：「相关领域」学士或硕士学位 + 英语流利 + 强动机 + 既往成绩。选拔按简历评审，可能面试（可视频）。「相关领域」未列硬清单，<b>Python/统计证书 + NLP 项目 + GitHub 作品集是核心论据</b>；建议邮件附课程描述预确认。</span></div>
+        <div class="kv"><span class="k">申请时间（28 批次推算）</span><span class="v"><b>单一窗口：约 1 月 1 日–2 月初</b>（2026 批次为 1/1–2/3）。错过等一年，务必设提醒。<span class="badge b-amber"><span>28 批次日期待核验</span></span></span></div>
+      </div>
+      <div>
+        <div class="kv"><span class="k">课程内容</span><span class="v">商业分析方向课含机器学习、数据挖掘、商业智能；第二年论文或企业项目。合作企业每年向一年级生提供带薪实习名额（按成绩分配）。</span></div>
+        <div class="kv"><span class="k">年总花费估算</span><span class="v"><b>第一年约 ¥11–13 万</b>（学费 4.2 万 + 里斯本生活费 7–9 万）；第二年学费减半。全程约 ¥20–24 万。</span></div>
+        <div class="kv"><span class="k">奖学金</span><span class="v">NOVA IMS 本身不发奖学金；可申请里斯本新大学社会福利处（SAS）资助。另有课程优秀奖。</span></div>
+      </div>
+    </div>
+    <div class="fit"><b>匹配点</b><span>简历评审制对「非典型背景 + 强项目证据」友好；学费低、专业排名硬、有实习通道。风险：「相关领域」解释权在委员会，先发邮件确认英语本科 + 网课证书是否受理，再交 €51。</span></div>
+    <div class="links"><span>项目页：</span><a class="src" href="https://www.novaims.unl.pt/en/education/programs/postgraduate-programs-and-master-degree-programs/master-degree-program-in-data-science-and-advanced-analytics-with-a-specialization-in-business-analytics/" target="_blank">novaims.unl.pt · DSAA Business Analytics</a></div>
+  </div>
+  <div class="school">
+    <div class="top"><h3><span>里斯本大学 ISEG · 商业数据分析硕士</span></h3><span class="en">Master in Data Analytics for Business</span><span class="badge b-green"><span>稳妥偏冲刺</span></span><span class="badge b-blue"><span>Eduniversal 西欧数据分析第 9（2025）</span></span></div>
+    <div class="meta"><span class="m"><span>葡萄牙 · 里斯本</span></span><span class="m"><span>3 学期（1.5 年）</span></span><span class="m"><span>全英授课</span></span><span class="m"><span>白天上课</span></span><span class="m"><span>名额仅 25</span></span></div>
+    <div class="cols">
+      <div>
+        <div class="kv"><span class="k">学费（官网 2026/27 暂定）</span><span class="v"><b>非欧盟总额 €9,850 ≈ ¥7.9 万</b>（第一年 €6,350，第二年 €3,500）。可申请分期。</span></div>
+        <div class="kv"><span class="k">先修与门槛（官网原文要点）</span><span class="v">优先经济/管理/金融/数学/统计/工程学位；<b>「其他领域学位可被选拔委员会认定为合适」</b>，按履历评审。评分 = 学位成绩换算 0–20 分 × 院校系数（0.7–1.3），<b>概率统计、编程与信息系统课程成绩可加 ±3 分</b>——统计/编程网课证书与项目直接作用于这一项。</span></div>
+        <div class="kv"><span class="k">申请材料</span><span class="v">学位证明、成绩单、CV、动机信；英语证书与推荐信可选（建议都交）。</span></div>
+      </div>
+      <div>
+        <div class="kv"><span class="k">课程内容</span><span class="v">编程基础、数据科学编程、高级统计方法、机器学习与数据挖掘、大数据工具、预测方法、最优化；末学期论文/项目/实习三选一。</span></div>
+        <div class="kv"><span class="k">年总花费估算</span><span class="v"><b>第一年约 ¥12–14 万</b>；1.5 年全程约 ¥18.5–21.5 万（学制短，总额反而低于多数两年制）。</span></div>
+        <div class="kv"><span class="k">申请时间</span><span class="v">分轮申请（通常冬春多轮）。<span class="badge b-amber"><span>28 批次轮次待核验</span></span></span></div>
+      </div>
+    </div>
+    <div class="fit warn"><b>风险提示</b><span>名额只有 25 人，且优先量化背景；胜负手在「统计/编程加分项 + 动机信 + 奖学金/科研证据」。建议与 NOVA IMS、FEP 同申互保。</span></div>
+    <div class="links"><span>项目页：</span><a class="src" href="https://www.iseg.ulisboa.pt/study/masters/data-analytics-for-business" target="_blank">iseg.ulisboa.pt · Data Analytics for Business</a></div>
+  </div>
+  <div class="school">
+    <div class="top"><h3><span>莫纳什大学马来西亚分校 · 数据科学硕士</span></h3><span class="en">Master of Data Science（Monash Malaysia）</span><span class="badge b-green"><span>稳妥 / 保底</span></span><span class="badge b-blue"><span>QS #36 · 学科 DS&AI #48</span></span></div>
+    <div class="meta"><span class="m"><span>马来西亚 · 雪兰莪</span></span><span class="m"><span>非 IT 背景 2 年 / 96 学分</span></span><span class="m"><span>全英授课</span></span><span class="m"><span>2 月 / 7 月入学</span></span><span class="m"><span>衔接课免费</span></span></div>
+    <div class="cols">
+      <div>
+        <div class="kv"><span class="k">学费（官网 2027）</span><span class="v"><b>国际生全程 RM 77,760 ≈ ¥12.7 万</b>。非相关背景走 Entry level 1，<b>一学期衔接单元（数据库、Python 编程、计算机体系、数学基础）免费</b>。申请费 RM100、注册费 RM200。</span></div>
+        <div class="kv"><span class="k">先修与门槛（官网）</span><span class="v">Entry level 1：任何专业本科学位，<b>最低 WAM 60</b>——加权 80+ 即稳达标。英语要求按莫纳什研究生标准（通常雅思 6.5、小分 6.0）<span class="badge b-amber"><span>小分要求待核验</span></span>。</span></div>
+        <div class="kv"><span class="k">入学时间</span><span class="v">2 月 / 7 月两季。28 Fall 对应 <b>2028 年 7 月入学</b>（滚动审理，提前数月申请）。</span></div>
+      </div>
+      <div>
+        <div class="kv"><span class="k">课程内容</span><span class="v">数据探索与可视化、数据整理、统计建模、大数据处理、机器学习；末段可选<b>行业实践项目或研究论文（论文路径可衔接 PhD）</b>。技术栈 Python / R / Hadoop / Spark。</span></div>
+        <div class="kv"><span class="k">年总花费估算</span><span class="v"><b>约 ¥10–12.5 万/年</b>（学费 6.3 万/年 + 生活费 4–6 万）。全程约 ¥21–25 万。</span></div>
+        <div class="kv"><span class="k">认可度与留居</span><span class="v">学位证与澳洲校本部一致（不标校区）；回国按莫纳什认可。马来西亚工作签门槛较高，留当地难度大于欧洲。</span></div>
+      </div>
+    </div>
+    <div class="fit"><b>匹配点</b><span>明确写「不需要 IT 学位」，衔接课免费补编程和数学，WAM 门槛友好，QS 排名全组合最高。若走论文路径还能衔接读博的长期目标。风险：留马来西亚就业难，价值主要在学位本身与回国认可。</span></div>
+    <div class="links"><span>项目页：</span><a class="src" href="https://www.monash.edu.my/study/postgraduate-and-research/information-technology/master-of-data-science" target="_blank">monash.edu.my · Master of Data Science</a></div>
+  </div>
+  <div class="school">
+    <div class="top"><h3><span>静冈大学 · 信息社会设计（英语课程）</span></h3><span class="en">Information Society Design, GSIST</span><span class="badge b-green"><span>稳妥 / 保底</span></span><span class="badge b-blue"><span>日本国立 · QS 综合待核</span></span></div>
+    <div class="meta"><span class="m"><span>日本 · 滨松</span></span><span class="m"><span>2 年</span></span><span class="m"><span>英语可授</span></span><span class="m"><span>10 月入学（另有 4 月）</span></span><span class="m"><span>研究型</span></span></div>
+    <div class="cols">
+      <div>
+        <div class="kv"><span class="k">费用（日本国立统一档）</span><span class="v"><b>学费 535,800 日元/年 ≈ ¥2.7 万</b>；入学金 282,000 日元 ≈ ¥1.4 万（一次性）；检定料 30,000 日元。两年学费+入学金合计约 ¥6.8 万。</span></div>
+        <div class="kv"><span class="k">先修与门槛</span><span class="v">情报学专攻外国人留学生入试按<b>外部英语成绩审查（TOEFL iBT / TOEIC L&R / IELTS 均可）</b>，无 GRE/GPA 硬线（第三方口径）。材料：研究计划书 ≤1,000 词 + 毕业论文/研究经历摘要 ≤1,000 词 + 推荐信。<span class="badge b-amber"><span>英语小分与导师内诺要求待核验</span></span></span></div>
+        <div class="kv"><span class="k">申请时间（28 批次推算）</span><span class="v">10 月入学约当年 3 月前后出愿；28 Fall 即 <b>2028 年 3 月前后</b>。<span class="badge b-amber"><span>待核验</span></span></span></div>
+      </div>
+      <div>
+        <div class="kv"><span class="k">方向内容</span><span class="v">信息社会设计属情报学专攻下的社会信息系方向，覆盖信息与社会、行为信息、数字内容等交叉课题；研究计划可写「语料库 × LLM 评测 × 语言教育」。</span></div>
+        <div class="kv"><span class="k">年总花费估算</span><span class="v"><b>约 ¥7.7–9.7 万/年</b>（学费 2.7 万 + 滨松生活费 5–7 万）——<b>全组合最低</b>。全程约 ¥17–21 万。MEXT / JASSO 奖学金可再降。</span></div>
+        <div class="kv"><span class="k">就业与留居</span><span class="v">毕业可转「技术·人文知识·国际业务」签证；IT 岗日语要求低于文系岗。若有 N4 基础，两年读到 N2 可打开当地就业面。</span></div>
+      </div>
+    </div>
+    <div class="fit"><b>匹配点</b><span>成本最低 + 研究计划书制（适合有科研叙事的申请者）+ 英语成绩即可申请 + 可衔接读博。风险：QS 综合排名不高，具体课程与导师名单须上官网核对。</span></div>
+    <div class="links"><span>情报学入试：</span><a class="src" href="https://www.inf.shizuoka.ac.jp/graduate_info/" target="_blank">inf.shizuoka.ac.jp/graduate_info</a></div>
+  </div>
+</section>
+<section id="reach">
+  <h2><span class="no">03</span>冲刺档（有明确门槛缺口或超预算）</h2>
+  <p class="lead">这些项目质量或排名更好，但每一项都标出了当前够不着的具体条件。补上对应缺口后再决定是否投入申请费。</p>
+  <div class="school">
+    <div class="top"><h3><span>乌普萨拉大学 · 数字人文硕士</span></h3><span class="en">Master's Programme in Digital Humanities</span><span class="badge b-orange"><span>冲刺（贵）</span></span><span class="badge b-blue"><span>QS #92</span></span></div>
+    <div class="meta"><span class="m"><span>瑞典 · 乌普萨拉</span></span><span class="m"><span>2 年 / 120 学分</span></span><span class="m"><span>全英授课</span></span><span class="m"><span>含 5 周实习</span></span></div>
+    <div class="cols">
+      <div>
+        <div class="kv"><span class="k">学费（官网）</span><span class="v"><b>总额 SEK 228,000 ≈ ¥15.5 万</b>（首付 SEK 57,000）。年总花费约 ¥16.7–18.7 万，<b>超出 10–13 万的年预算口径</b>。</span></div>
+        <div class="kv"><span class="k">先修与门槛（官网）</span><span class="v">本科主修须人文或社科——<b>英语专业完全对口</b>。英语要求 Swedish English 6（对应雅思 6.5、小分不低于 5.5，映射待核）。无 GPA 硬线；选拔看申请摘要表 + 毕业论文/项目摘要，可能面试。</span></div>
+      </div>
+      <div>
+        <div class="kv"><span class="k">课程内容</span><span class="v">第一学期编程基础 + 文本/视觉分析 + AI 应用；第二学期<b>语料库工具、NLP、机器学习、大语言模型</b> + 可视化/计算机视觉。第三学期选修 + 研究设计，第四学期论文。</span></div>
+        <div class="kv"><span class="k">申请时间</span><span class="v">每年 1 月 15 日截止；28 Fall 即 <b>2028 年 1 月 15 日</b>（推算）。申请码 UU-M5280。</span></div>
+      </div>
+    </div>
+    <div class="fit warn"><b>判断</b><span>背景匹配度全组合最高（DH + NLP + LLM 评测方向契合度高），但两年总成本约 ¥33.5–37.5 万。若拿到奖学金可重新评估；否则仅作冲刺。</span></div>
+    <div class="links"><span>项目页：</span><a class="src" href="https://www.uu.se/en/study/programme/masters-programme-digital-humanities" target="_blank">uu.se · Digital Humanities</a></div>
+  </div>
+  <div class="school">
+    <div class="top"><h3><span>鲁汶大学 · 信息管理硕士</span></h3><span class="en">Master of Information Management（KU Leuven）</span><span class="badge b-orange"><span>冲刺</span></span><span class="badge b-blue"><span>QS #60</span></span></div>
+    <div class="meta"><span class="m"><span>比利时 · 鲁汶</span></span><span class="m"><span>1 年 / 60 ECTS</span></span><span class="m"><span>全英授课</span></span><span class="m"><span>非技术导向 + DS 选修</span></span></div>
+    <div class="cols">
+      <div>
+        <div class="kv"><span class="k">门槛（官网逐条）</span><span class="v">① 学术型本科任何专业可申；② <b>雅思 7.0（小分 6.5）</b>，或 6.5（小分 6.0）+ 一年英语授课全日制高教经历；③ <b>强制 GMAT 620（Q49）/ Focus 585（Q82）/ GRE V154+Q164</b>（比利时学位豁免）；④ 建议先修 UML（官方 edX MOOC）。</span></div>
+        <div class="kv"><span class="k">学费与截止</span><span class="v">学费按官方计算器逐人核定；第三方显示非 EEA 约 €9,493/年 <span class="badge b-amber"><span>待核验</span></span>。非 EEA 截止约 5 月 1 日。</span></div>
+      </div>
+      <div>
+        <div class="kv"><span class="k">为什么值得冲</span><span class="v">1 年制总成本可能低于两年制稳妥档（若学费核实为 €9,493，全程约 ¥17–19 万）；QS #60 + 商学院 EQUIS 认证。</span></div>
+        <div class="kv"><span class="k">缺口清单</span><span class="v">雅思重考到 7.0（6.5）+ GMAT/GRE 一项。备考量约 3–6 个月。</span></div>
+      </div>
+    </div>
+    <div class="fit warn"><b>判断</b><span>双硬门槛（语言 + 标化）是它从稳妥降为冲刺的原因。若愿意考 GMAT/GRE，它是「低总成本 + 高排名」的最优冲刺标的。</span></div>
+    <div class="links"><span>录取要求：</span><a class="src" href="https://www.kuleuven.be/opleidingen/programmes/master-information-management/admission-requirements" target="_blank">kuleuven.be · admission-requirements</a></div>
+  </div>
+  <div class="school">
+    <div class="top"><h3><span>都柏林大学 UCD · 人机交互硕士</span></h3><span class="en">MSc Human Computer Interaction（W521）</span><span class="badge b-orange"><span>冲刺（贵）</span></span><span class="badge b-blue"><span>QS #100</span></span></div>
+    <div class="meta"><span class="m"><span>爱尔兰 · 都柏林</span></span><span class="m"><span>1 年</span></span><span class="m"><span>任何专业可申</span></span><span class="m"><span>滚动审理</span></span></div>
+    <div class="cols">
+      <div>
+        <div class="kv"><span class="k">门槛（官网）</span><span class="v">任何专业本科 + 2:1（中国院校换算口径待核）+ 雅思 6.5（小分 6.0）。申请费 €70；10 月 1 日开放滚动审理，招满即止。</span></div>
+        <div class="kv"><span class="k">学费</span><span class="v">非欧盟约 <b>€24,700–25,200/年 ≈ ¥19.8–20.2 万</b>（第三方多源，官方费用页待核）。叠加都柏林生活费，年总约 ¥32–35 万。</span></div>
+      </div>
+      <div>
+        <div class="kv"><span class="k">亮点</span><span class="v">爱尔兰唯一 HCI 硕士，社科方法取向，毕业 2 年工签，英语国家科技公司聚集。EU 学费减免不面向非 EU。</span></div>
+        <div class="kv"><span class="k">判断</span><span>背景门槛全组合最宽松，但费用是硬伤。仅在预算上调或拿到外部资助时考虑。</span></div>
+      </div>
+    </div>
+    <div class="links"><span>项目页：</span><a class="src" href="https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=MAJR&VIEW=INT&MAJR=W521" target="_blank">hub.ucd.ie · MSc HCI</a></div>
+  </div>
+  <div class="school">
+    <div class="top"><h3><span>都柏林圣三一 TCD · 数字人文与文化</span></h3><span class="en">M.Phil. Digital Humanities and Culture</span><span class="badge b-orange"><span>冲刺（GPA 缺口 + 贵）</span></span><span class="badge b-blue"><span>QS #75</span></span></div>
+    <div class="meta"><span class="m"><span>爱尔兰 · 都柏林</span></span><span class="m"><span>1 年</span></span><span class="m"><span>写作样本 ≤2,500 词</span></span></div>
+    <div class="cols">
+      <div>
+        <div class="kv"><span class="k">门槛（官网）</span><span class="v"><b>最低 GPA 3.3/4.0（2:1）</b>——GPA 低于 3.3 即不达标；加权百分制 80+ 按 TCD 中国院校换算有争取空间，须邮件招生办确认。需写作样本 + 指定模板个人陈述。</span></div>
+        <div class="kv"><span class="k">学费与截止</span><span class="v">国际学费第三方口径 €18,720–20,270/年 <span class="badge b-amber"><span>官网待核</span></span> ≈ ¥15–16.2 万；年总约 ¥27–31 万。截止约 6 月 30 日。</span></div>
+      </div>
+      <div>
+        <div class="kv"><span class="k">亮点</span><span class="v">Trinity DH 中心 + ADAPT + DARIAH 网络，DH 领域欧洲重镇；语料库/可视化项目与写作样本要求高度契合。</span></div>
+        <div class="kv"><span class="k">判断</span><span>GPA 与费用双重缺口。除非换算口径确认通过且预算上调，否则不建议投申请费。</span></div>
+      </div>
+    </div>
+    <div class="links"><span>项目页：</span><a class="src" href="https://www.tcd.ie/courses/postgraduate/courses/digital-humanities-and-culture-mphil/" target="_blank">tcd.ie · DH and Culture M.Phil.</a></div>
+  </div>
+  <div class="school">
+    <div class="top"><h3><span>格罗宁根大学 · 信息科学 / 数字人文</span></h3><span class="en">MA Communication & Information Studies</span><span class="badge b-orange"><span>冲刺（贵）</span></span><span class="badge b-blue"><span>QS #145</span></span></div>
+    <div class="meta"><span class="m"><span>荷兰 · 格罗宁根</span></span><span class="m"><span>1 年 / 60 ECTS</span></span><span class="m"><span>全英授课</span></span></div>
+    <div class="cols">
+      <div>
+        <div class="kv"><span class="k">门槛</span><span class="v">非荷兰研究型大学背景需<b>约 120 ECTS 人文课程</b>——英语本科大概率满足，须按课程对照表核验。信息科学 track 含 NLP、语义网、数字传播。</span></div>
+        <div class="kv"><span class="k">学费与截止</span><span class="v">非 EEA €19,900/年（2026/27 官网）≈ ¥15.9 万；年总约 ¥26–28 万。非 EEA 截止 5 月 1 日。</span></div>
+      </div>
+      <div>
+        <div class="kv"><span class="k">判断</span><span>1 年制 + 荷兰 1 年 orientation 签 + 英语岗市场，但费用超预算。与 UvA Information Studies（约 €34,400）同列荷兰冲刺组。</span></div>
+        <div class="kv"><span class="k">语言</span><span class="v">雅思/托福要求以项目页为准 <span class="badge b-amber"><span>小分待核验</span></span>。</span></div>
+      </div>
+    </div>
+    <div class="links"><span>信息科学：</span><a class="src" href="https://www.rug.nl/masters/information-science/?lang=en" target="_blank">rug.nl · Information Science</a></div>
+  </div>
+  <div class="school">
+    <div class="top"><h3><span>FAU 埃尔朗根-纽伦堡 · 数字人文硕士</span></h3><span class="en">MA Digital Humanities（免学费）</span><span class="badge b-orange"><span>冲刺（CS 学分缺口）</span></span><span class="badge b-blue"><span>QS #218</span></span></div>
+    <div class="meta"><span class="m"><span>德国 · 埃尔朗根</span></span><span class="m"><span>4 学期</span></span><span class="m"><span>德英混合授课</span></span><span class="m"><span>需 APS</span></span></div>
+    <div class="cols">
+      <div>
+        <div class="kv"><span class="k">门槛（官网）</span><span class="v">对口 DH 本科均分 2.50（德制）内直录；<b>其他学位需 ≥25 ECTS 计算机 + ≥25 ECTS 人文社科 + 面试 + 均分 ≤3.75</b>。加权 80+ 按巴伐利亚公式约折 2.4（参考值），成绩够；<b>缺口在 25 ECTS CS 学分</b>。官方 DH 模块课（德语）可补修。</span></div>
+        <div class="kv"><span class="k">费用与截止</span><span class="v">免学费，仅学期费（约 €150–300/学期，待核）。年总约 ¥8.5–10.5 万。冬季入学 7 月 15 日截止。</span></div>
+      </div>
+      <div>
+        <div class="kv"><span class="k">缺口怎么补</span><span class="v">Python/离散数学网课证书的 ECTS 值须邮件确认能否计入；不足再修带 ECTS 的 CS 课程。<b>先发邮件问系里认可清单，再决定投入</b>。APS 提前 3–4 个月启动。</span></div>
+        <div class="kv"><span class="k">判断</span><span>成本最优的欧洲名校 DH，但学分缺口 + 德语模块 + APS 三重前置，周期长。</span></div>
+      </div>
+    </div>
+    <div class="links"><span>项目页：</span><a class="src" href="https://www.fau.eu/degree-program/digital-humanities-m-a/" target="_blank">fau.eu · Digital Humanities M.A.</a></div>
+  </div>
+</section>
+<section id="floor">
+  <h2><span class="no">04</span>保底候选与明确排除</h2>
+  <p class="lead">保底轴以「英语授课 + 低学费 + 门槛可达」为准；排除项均有官网依据，避免浪费申请费。</p>
+  <div class="tblwrap">
+    <table>
+      <thead><tr><th><span>项目</span></th><th><span>定位</span></th><th><span>关键事实</span></th><th><span>待核验</span></th></tr></thead>
+      <tbody>
+        <tr><td><b><span>马来亚大学 UM · 数据科学</span></b><br><span>QS #58</span></td><td><span class="badge b-blue"><span>保底候选</span></span></td><td><span>国际生全程 RM 41,700 ≈ ¥6.8 万；雅思 6.0 / 托福 iBT 60 即达语言线。</span></td><td><span>是否要求计算机相关本科或补修课；学制长度。</span></td></tr>
+        <tr><td><b><span>朱拉隆功 · 信息研究硕士</span></b><br><span>MA Information Studies</span></td><td><span class="badge b-blue"><span>保底候选</span></span></td><td><span>泰国首个英语授课信息研究项目；第三方显示约 ¥3 万/年；2 年制。</span></td><td><span>学费原币（泰铢）口径、先修、截止日期。</span></td></tr>
+        <tr><td><b><span>UEF 东芬兰 · 数字营销与分析</span></b></td><td><span class="badge b-red"><span>排除</span></span></td><td><span>官网三条硬资格：60 ECTS 商科 + 5 ECTS 定量方法 + GPA 3.5/5，须同时满足。</span></td><td><span>—</span></td></tr>
+        <tr><td><b><span>Aalto · 商业分析 / 营销</span></b></td><td><span class="badge b-red"><span>排除</span></span></td><td><span>官网 Eligibility：商经相关本科学位。英语专业不符合。</span></td><td><span>—</span></td></tr>
+        <tr><td><b><span>Nova SBE · 商业分析</span></b></td><td><span class="badge b-red"><span>排除</span></span></td><td><span>非欧盟 €13,249 起 + 量化背景倾向 + 竞争激烈；性价比低于 NOVA IMS/ISEG。</span></td><td><span>—</span></td></tr>
+        <tr><td><b><span>英国 conversion 组</span></b></td><td><span class="badge b-gray"><span>对照</span></span></td><td><span>门槛最友好（任何专业、无需编程），但国际学费 £26,800–32,800/年，年总 35 万+。</span></td><td><span>—</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+<section id="budget">
+  <h2><span class="no">05</span>预算测算表（折人民币）</h2>
+  <p class="lead">学费为官网或标注来源的第三方口径；生活费为粗估区间。汇率：1€≈8.0 / 1 RM≈1.63 / 100 日元≈5 / 1 SEK≈0.68。<b>一年制项目年花费高但总额可能更低</b>，两个口径都看。</p>
+  <div class="tblwrap">
+    <table>
+      <thead><tr><th><span>项目</span></th><th><span>学制</span></th><th><span>学费（原币）</span></th><th><span>学费折 ¥</span></th><th><span>生活费 ¥/年</span></th><th><span>年总 ¥</span></th><th><span>全程总额 ¥</span></th><th><span>判定</span></th></tr></thead>
+      <tbody>
+        <tr><td><b><span>静冈 · 信息社会设计</span></b></td><td><span>2 年</span></td><td><span>53.58 万日元/年 + 入学金 28.2 万</span></td><td><span>≈6.8 万</span></td><td><span>5–7 万</span></td><td><span>7.7–9.7 万</span></td><td><span>17–21 万</span></td><td><span class="ok"><span>✓ 最低</span></span></td></tr>
+        <tr><td><b><span>FEP · 数据分析</span></b></td><td><span>2 年</span></td><td><span>€5,000/年</span></td><td><span>≈8 万</span></td><td><span>6–8 万</span></td><td><span>10–12 万</span></td><td><span>20–24 万</span></td><td><span class="ok"><span>✓ 达标</span></span></td></tr>
+        <tr><td><b><span>NOVA IMS · DSAA(BA)</span></b></td><td><span>2 年</span></td><td><span>€8,000 总额</span></td><td><span>≈6.4 万</span></td><td><span>7–9 万</span></td><td><span>首年 11–13 万</span></td><td><span>20–24 万</span></td><td><span class="ok"><span>✓ 基本达标</span></span></td></tr>
+        <tr><td><b><span>莫纳什马来 · MDS</span></b></td><td><span>2 年</span></td><td><span>RM 77,760 总额</span></td><td><span>≈12.7 万</span></td><td><span>4–6 万</span></td><td><span>10–12.5 万</span></td><td><span>21–25 万</span></td><td><span class="ok"><span>✓ 达标</span></span></td></tr>
+        <tr><td><b><span>ISEG · DAB</span></b></td><td><span>1.5 年</span></td><td><span>€9,850 总额</span></td><td><span>≈7.9 万</span></td><td><span>7–9 万</span></td><td><span>首年 12–14 万</span></td><td><span>18.5–21.5 万</span></td><td><span class="mid"><span>△ 首年略超</span></span></td></tr>
+        <tr><td><b><span>FAU · DH（免学费）</span></b></td><td><span>2 年</span></td><td><span>仅学期费</span></td><td><span>≈0.5 万</span></td><td><span>8–10 万</span></td><td><span>8.5–10.5 万</span></td><td><span>16.5–20.5 万</span></td><td><span class="ok"><span>✓ 达标</span></span></td></tr>
+        <tr><td><b><span>KU Leuven · 信息管理</span></b></td><td><span>1 年</span></td><td><span>≈€9,493(待核)</span></td><td><span>≈7.6 万</span></td><td><span>9–11 万</span></td><td><span>16.6–18.6 万</span></td><td><span>16.6–18.6 万</span></td><td><span class="mid"><span>△ 总额低/年超</span></span></td></tr>
+        <tr><td><b><span>乌普萨拉 · DH</span></b></td><td><span>2 年</span></td><td><span>SEK 228,000 总额</span></td><td><span>≈15.5 万</span></td><td><span>9–11 万</span></td><td><span>16.7–18.7 万</span></td><td><span>33.5–37.5 万</span></td><td><span class="over"><span>✗ 超预算</span></span></td></tr>
+        <tr><td><b><span>格罗宁根 · IS/DH</span></b></td><td><span>1 年</span></td><td><span>€19,900</span></td><td><span>≈15.9 万</span></td><td><span>10–12 万</span></td><td><span>26–28 万</span></td><td><span>26–28 万</span></td><td><span class="over"><span>✗ 超预算</span></span></td></tr>
+        <tr><td><b><span>TCD · DH 与文化</span></b></td><td><span>1 年</span></td><td><span>≈€18,720–20,270(待核)</span></td><td><span>≈15–16.2 万</span></td><td><span>12–15 万</span></td><td><span>27–31 万</span></td><td><span>27–31 万</span></td><td><span class="over"><span>✗ 超预算</span></span></td></tr>
+        <tr><td><b><span>UCD · HCI</span></b></td><td><span>1 年</span></td><td><span>≈€24,700–25,200(待核)</span></td><td><span>≈19.8–20.2 万</span></td><td><span>12–15 万</span></td><td><span>32–35 万</span></td><td><span>32–35 万</span></td><td><span class="over"><span>✗ 超预算</span></span></td></tr>
+        <tr><td><b><span>UM 马来亚 · MDS</span></b></td><td><span>待核</span></td><td><span>RM 41,700 总额</span></td><td><span>≈6.8 万</span></td><td><span>4–6 万</span></td><td><span>7–10 万</span></td><td><span>13–19 万</span></td><td><span class="ok"><span>✓ 达标</span></span></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="note"><b>口径提醒：</b><span>所有学费为 2026/27 或 2027 批次公示价，28 批次普遍会上调 3–8%；生活费按单人节俭住宿估算。申请前以官网当年数字重算，本表用于排序不用于承诺。</span></div>
+</section>
+<section id="timeline">
+  <h2><span class="no">06</span>28 Fall 申请时间线（2027–2028）</h2>
+  <p class="lead">目标 2028 年秋入学。以下日期由各校已公布的 2026/27 批次节奏推算，<b>全部须在 2027 年秋官网复核</b>。NOVA IMS 单窗口和北欧 1 月截止是最容易错过的两个节点。</p>
+  <div class="tl">
+    <div class="step"><div class="when"><span>2026.12 – 2027.06 · 打底期</span></div><div class="what"><span>雅思重考冲 7.0（小分 6.5）；决定是否考 GMAT/GRE（只为 KU Leuven）；给 FAU / NOVA IMS / TCD 发背景预确认邮件；整理 GitHub 作品集与会议材料；修掉简历占位符。</span></div></div>
+    <div class="step"><div class="when"><span>2027.07 – 08 · 材料期</span></div><div class="what"><span>CV / 动机信 / 写作样本（TCD ≤2,500 词）/ 研究计划书（静冈 ≤1,000 词）定稿；两封推荐信；成绩单与学位公证；德国线启动 APS。</span></div></div>
+    <div class="step"><div class="when"><span>2027.10 · 早轮开放</span></div><div class="what"><span>UCD 滚动审理开放（10/1 起，招满即止）；其余材料收尾。</span></div></div>
+    <div class="step"><div class="when"><span>2028.01 · 关键截止月</span></div><div class="what"><span>乌普萨拉 DH：1/15；NOVA IMS：约 1/1–2/3 单窗口（错过等一年）；ISEG 冬季轮。</span></div></div>
+    <div class="step"><div class="when"><span>2028.01 – 03 · 主申期</span></div><div class="what"><span>FEP 第一轮（约 1–3 月）；静冈 10 月入学出愿（约 3 月）；莫纳什马来 7 月入学滚动申请。</span></div></div>
+    <div class="step"><div class="when"><span>2028.05 – 06 · 欧洲晚轮</span></div><div class="what"><span>KU Leuven 非 EEA：约 5/1；格罗宁根：5/1；TCD：约 6/30。</span></div></div>
+    <div class="step"><div class="when"><span>2028.07 · 德国冬季</span></div><div class="what"><span>FAU DH：7/15 截止；APS 须在此前完成。</span></div></div>
+    <div class="step"><div class="when"><span>2028.08 – 09 · 行后期</span></div><div class="what"><span>签证、资金证明、住宿、注册。葡萄牙签证需先缴首期学费换录取确认函。</span></div></div>
+  </div>
+</section>
+<section id="plan">
+  <h2><span class="no">07</span>先修补强计划（对照申请者背景逐项）</h2>
+  <p class="lead">若已具备线代/概率统计/离散数学/Python 网课证书 + 编程项目 + GitHub 部署经验，就不再是「零量化背景」，足以支撑稳妥档全部申请。剩余缺口按目标校分三条线。</p>
+  <div class="tblwrap">
+    <table>
+      <thead><tr><th><span>缺口</span></th><th><span>影响哪些学校</span></th><th><span>怎么补</span></th><th><span>优先级</span></th></tr></thead>
+      <tbody>
+        <tr><td><b><span>雅思 7.0（小分 6.5）</span></b></td><td><span>KU Leuven 硬线；利兹等英国校</span></td><td><span>2027 上半年重考一次；若阅读是强项，主攻写作/口语小分</span></td><td><span class="ok"><span>高</span></span></td></tr>
+        <tr><td><b><span>GMAT / GRE</span></b></td><td><span>仅 KU Leuven 信息管理</span></td><td><span>若决定冲鲁汶：2027 上半年备考；离散数学+统计基础对 Q 部分有利</span></td><td><span class="mid"><span>中（可选）</span></span></td></tr>
+        <tr><td><b><span>25 ECTS 计算机学分</span></b></td><td><span>FAU DH（免学费线）</span></td><td><span>先邮件确认网课证书 ECTS 能否计入；不足再修带 ECTS 的 CS 课程</span></td><td><span class="mid"><span>中（仅德国线）</span></span></td></tr>
+        <tr><td><b><span>统计/编程成绩证明</span></b></td><td><span>ISEG（±3 加分）、FEP、NOVA IMS</span></td><td><span>把证书 + 课程描述 + GitHub 项目链接打包进申请材料</span></td><td><span class="ok"><span>已完成大半</span></span></td></tr>
+        <tr><td><b><span>微积分</span></b></td><td><span>墨尔本等硬先修 DS</span></td><td><span>暂不必补；若未来转向硬 DS 再修 Calculus I/II</span></td><td><span class="badge b-gray"><span>低</span></span></td></tr>
+        <tr><td><b><span>研究计划书（英文 ≤1,000 词）</span></b></td><td><span>静冈；日本线通用</span></td><td><span>以「语料库驱动的 LLM 评测 × 语言教育」等为题；2027 夏定稿</span></td><td><span class="ok"><span>高（日本线）</span></span></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="note"><b>关于补数学课：</b><span>若线代/概率统计/离散数学证书已到手，稳妥档需求已全覆盖。真正要补的是①雅思小分、②（可选）GMAT/GRE、③（德国线）可认证 CS 学分。</span></div>
+</section>
+<section id="cv">
+  <h2><span class="no">08</span>申请材料自查（提交前必须处理）</h2>
+  <p class="lead">申请材料提交前，逐项检查以下常见硬伤。任何一条留在材料里，都会在招生办眼里扣分。</p>
+  <ul class="tight">
+    <li><b>所有「[to be confirmed]」类占位符必须删除或填实</b>：项目规模、论文题目与录用状态等。</li>
+    <li><b>未来会议的时态</b>：会议尚未召开时，不要写「Delivered a presentation」；改为「Accepted for poster & oral presentation」，并与录用信一致。</li>
+    <li><b>排版错误</b>：检查标题词内多余空格、项目符号混用等细节。</li>
+    <li><b>GPA 口径</b>：4.0 制与百分制可以并存，但按 GPA 卡线的学校（如 TCD），先确认对方用哪个口径换算。</li>
+    <li><b>证书材料</b>：近期证书确保能出示原件；网课证书建议附成绩/ECTS 说明页，便于学分认定。</li>
+  </ul>
+</section>
+<section id="verify">
+  <h2><span class="no">09</span>待核验清单与信息来源</h2>
+  <p class="lead">本页所有数字的来源分两档：官网直接核实与第三方口径（标「待核验」）。申请前按此清单逐项上官网复核 28 批次。</p>
+  <details open><summary><span>官网已核实</span></summary><div class="body"><ul class="tight">
+    <li><span>FEP 学费 €5,000/年、任何专业可申、统计基础画像 —— </span><a class="src" href="https://programmes.fep.up.pt/masters/data-analytics/" target="_blank">项目页</a></li>
+    <li><span>ISEG 非欧盟 €9,850、其他学位可评审、统计/编程 ±3 加分、名额 25 —— </span><a class="src" href="https://www.iseg.ulisboa.pt/study/masters/data-analytics-for-business" target="_blank">项目页</a></li>
+    <li><span>NOVA IMS 非欧盟 €8,000、预注册费可抵扣、单窗口 1/1–2/3 —— </span><a class="src" href="https://www.novaims.unl.pt/en/education/programs/postgraduate-programs-and-master-degree-programs/master-degree-program-in-data-science-and-advanced-analytics-with-a-specialization-in-business-analytics/" target="_blank">项目页</a></li>
+    <li><span>KU Leuven 雅思 7.0(6.5)、GMAT/GRE 强制 —— </span><a class="src" href="https://www.kuleuven.be/opleidingen/programmes/master-information-management/admission-requirements" target="_blank">录取要求页</a></li>
+    <li><span>UEF 三条硬资格（60 ECTS 商科 + 5 ECTS 定量 + GPA 3.5/5）—— </span><a class="src" href="https://www.uef.fi/en/degree-programme/masters-degree-programme-in-digital-marketing-and-analytics" target="_blank">项目页</a></li>
+    <li><span>乌普萨拉 DH 人文社科主修、SEK 228,000、1/15 截止 —— </span><a class="src" href="https://www.uu.se/en/study/programme/masters-programme-digital-humanities" target="_blank">项目页</a></li>
+    <li><span>莫纳什马来 MDS 任何专业 WAM 60、RM 77,760、免费衔接课 —— </span><a class="src" href="https://www.monash.edu.my/study/postgraduate-and-research/information-technology/master-of-data-science" target="_blank">项目页</a></li>
+    <li><span>TCD GPA 3.3 硬线、写作样本、6/30 截止 —— </span><a class="src" href="https://www.tcd.ie/courses/postgraduate/courses/digital-humanities-and-culture-mphil/" target="_blank">项目页</a></li>
+  </ul></div></details>
+  <details><summary><span>待核验（第三方口径 / 28 批次推算）</span></summary><div class="body"><ul class="tight">
+    <li><span>UCD HCI 国际学费 €24,700–25,200 → 上 UCD 官方费用页核定。</span></li>
+    <li><span>TCD DH 国际学费 €18,720–20,270 → 上 TCD 费用页核定。</span></li>
+    <li><span>KU Leuven 非 EEA 学费 ≈€9,493 → 用官方学费计算器核定。</span></li>
+    <li><span>静冈 ISD 英语小分、导师内诺、出愿月份 → 上情报学研究科官网核验。</span></li>
+    <li><span>UM MDS 先修与学制；朱拉 IS 学费原币与先修 → 两校官网。</span></li>
+    <li><span>乌普萨拉 English 6 的雅思小分映射（5.5）→ universityadmissions.se。</span></li>
+    <li><span>UCD/TCD 对中国 211 的 2:1 换算口径 → 两校中国区录取要求页或邮件。</span></li>
+    <li><span>全部 28 批次（2028 入学）申请开放/截止日期 → 2027 年秋逐校复核。</span></li>
+    <li><span>QS 名次为 2026 版综合榜；2027/2028 版会变动，文书引用前复核。</span></li>
+  </ul></div></details>
+</section>
+</div>
+<footer>
+  <div class="wrap">
+    <p><span>更新：2026-12-02 · 数据口径：官网 2026/27–2027 批次公示 + 标注来源的第三方估算 · 汇率与生活费为粗估，申请前以官网当年数字为准。</span></p>
+    <p><span>本仓库为公开项目数据，不含任何特定个人的隐私信息。仅供选校参考，不构成录取承诺。</span></p>
+  </div>
+</footer>
+<script>
+const links=[...document.querySelectorAll('nav a')];
+const secs=links.map(a=>document.querySelector(a.getAttribute('href')));
+function highlight(){let idx=0;secs.forEach((s,i)=>{if(s&&s.getBoundingClientRect().top<120)idx=i;});links.forEach((a,i)=>a.classList.toggle('on',i===idx));}
+document.addEventListener('scroll',highlight,{passive:true});highlight();
+links.forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const t=document.querySelector(a.getAttribute('href'));if(t)window.scrollTo({top:t.offsetTop-58,behavior:'smooth'});}));
+</script>
+</body>
+</html>

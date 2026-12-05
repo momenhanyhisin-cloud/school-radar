@@ -1,0 +1,23 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Data integrity (sha256)
+        run: sha256sum -c SHA256SUMS
+      - name: Page sanity
+        run: |
+          test -s index.html
+          grep -q "</html>" index.html
+          test -s "data/选校数据库_文科转码_公开版.md"

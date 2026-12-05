@@ -1,5 +1,7 @@
 # School Radar · Liberal-Arts-to-Tech Master's Program Selector
 
+[![ci](https://github.com/momenhanyhisin-cloud/school-radar/actions/workflows/ci.yml/badge.svg)](https://github.com/momenhanyhisin-cloud/school-radar/actions/workflows/ci.yml)
+
 A reference tool for applicants from humanities / social-science backgrounds (English, linguistics, etc.) moving into Data Science, Information Science, Digital Humanities, Business Analytics, Localization, and Computational Linguistics master's programs. Target intake: Fall 2028.
 
 ## Files
@@ -16,7 +18,7 @@ A reference tool for applicants from humanities / social-science backgrounds (En
 - Exchange rates and living costs are rough estimates. Confirm against each university's current-year figures before applying.
 
 ## Maintenance
-This repository is maintained periodically by the owner. Updates are pushed only on explicit request.
+This repository is maintained periodically by the owner. Updates are pushed only on explicit request. When the data file changes, regenerate its checksum: `sha256sum data/选校数据库_文科转码_公开版.md > SHA256SUMS`.
 
 ## Disclaimer
 For reference only; not an admission guarantee. All program details are subject to each university's official current-year publication.

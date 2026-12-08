@@ -1,0 +1,21 @@
+{
+  "title": "school-radar",
+  "description": "Applied project: a school information aggregator. Gated by typecheck, lint and build on every push. An application rather than a research instrument; no evaluation claim is made for it.",
+  "creators": [
+    {
+      "name": "Jin, Xi",
+      "orcid": "0009-0003-2131-501X",
+      "affiliation": "Zhengzhou University",
+      "type": "ProjectMember"
+    }
+  ],
+  "version": "0.1.0",
+  "access_right": "open",
+  "keywords": [
+    "applied project",
+    "web application"
+  ],
+  "license": "mit",
+  "upload_type": "software",
+  "language": "eng"
+}
